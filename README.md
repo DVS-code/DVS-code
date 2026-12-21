@@ -1,43 +1,57 @@
-<img src="assets/banner.png" width="100%" alt="DVS — GTAVI and Forza modding tools">
+<img src="assets/banner.svg" width="100%" alt="DVS: GTA VI and Forza Horizon 6 modding tools">
 
 <div align="center">
 
-GTAVI and Forza modding tools. Everything here is free and open source.
+Free, open-source modding tools for **GTA VI** and **Forza Horizon 6**.
 
-[YouTube — DVSsquad](https://www.youtube.com/@DVSsquad) &nbsp;·&nbsp; [Vice City Modz](https://discord.gg/xfcRJTG3Z6) &nbsp;·&nbsp; [xuvo.dev](https://xuvo.dev)
+[![YouTube](https://img.shields.io/badge/YouTube-DVSsquad-7c3aed?style=flat&logo=youtube&logoColor=white&labelColor=1a1033)](https://www.youtube.com/@DVSsquad) [![Discord](https://img.shields.io/badge/Discord-Vice%20City%20Modz-7c3aed?style=flat&logo=discord&logoColor=white&labelColor=1a1033)](https://discord.gg/xfcRJTG3Z6) [![Website](https://img.shields.io/badge/Web-xuvo.dev-7c3aed?style=flat&logo=googlechrome&logoColor=white&labelColor=1a1033)](https://xuvo.dev)
 
 </div>
 
-## Vice City Studio
+## GTA VI
 
-A modding studio for GTA VI. Convert cars from other games, build your own models, and edit menus, liveries, sounds and handling in one place — no hex editor required. The pause menu in the ReVIvedMP multiplayer mod was built with its Menu Editor.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-**[DVS-code/Vice-City-Studio](https://github.com/DVS-code/Vice-City-Studio)**
+### [Vice City Studio](https://github.com/DVS-code/Vice-City-Studio)
 
-## More tools
+Every GTA VI modding tool in one Windows app. Convert cars from other games, build your own models, and edit menus, liveries, sounds and handling. No hex editor needed. The pause menu in the ReVIvedMP multiplayer mod was built with its Menu Editor.
 
-| Project | What it does |
+[![Stars](https://img.shields.io/github/stars/DVS-code/Vice-City-Studio?style=flat&color=7c3aed&labelColor=1a1033&logo=github)](https://github.com/DVS-code/Vice-City-Studio/stargazers) ![C#](https://img.shields.io/badge/C%23-1a1033?style=flat&logo=dotnet&logoColor=white)
+
+</td>
+<td width="50%" valign="top">
+
+### [GTA6Lens](https://github.com/DVS-code/GTA6Lens)
+
+Use your phone as a hand-held camera inside GTA VI, with Car View, Freecam, a live view and recording. Its Forza twin is [HorizonLens](https://github.com/DVS-code/HorizonLens-FH6).
+
+[![Stars](https://img.shields.io/github/stars/DVS-code/GTA6Lens?style=flat&color=7c3aed&labelColor=1a1033&logo=github)](https://github.com/DVS-code/GTA6Lens/stargazers) ![Python](https://img.shields.io/badge/Python-1a1033?style=flat&logo=python&logoColor=white)
+
+</td>
+</tr>
+</table>
+
+## Forza Horizon 6
+
+| Tool | What it does |
 | --- | --- |
-| [GTA6Lens](https://github.com/DVS-code/GTA6Lens) | A phone camera for GTA VI. HorizonLens is the Forza Horizon 6 version. |
-| [Neptune](https://github.com/DVS-code/Neptune) | Forza Horizon 6 mod tool — animations, engine swaps and more. |
-| [ForzaCryptoTool](https://github.com/DVS-code/Forza-Crypto-Tool) | FH6 save cryptography, solved and fully local. No server; your keys stay yours. |
-| [FH6-DynoLab](https://github.com/DVS-code/FH6-DynoLab) | Dyno tools for FH6. |
+| **[Forza Crypto Tool](https://github.com/DVS-code/Forza-Crypto-Tool)** | FH6 save encryption, solved. Runs fully offline, so your keys stay yours. |
+| **[Neptune](https://github.com/DVS-code/Neptune)** | Live tuning: animations, engine swaps and more. |
+| **[LunyTunes](https://github.com/DVS-code/LunyTunes)** | An external mod menu. |
+| **[HorizonLens](https://github.com/DVS-code/HorizonLens-FH6)** | Your phone as a hand-held camera, with live view and recording. |
+| **[Offline Patcher](https://github.com/DVS-code/FH6-Offline-Patcher)** | Patches the game to run offline. |
+| **[Badge Unlocker](https://github.com/DVS-code/FH6-Badge-Unlocker)** | Unlocks every profile badge in one click, after backing up your save. |
+| **[Livery Swap](https://github.com/DVS-code/fh6-livery-swap)** | Turns liveries you downloaded from other players into your own. |
+| **[Character Converter](https://github.com/DVS-code/FH6-Character-Converter)** | Converts humanoid character models for the game. |
+| **[DynoLab](https://github.com/DVS-code/FH6-DynoLab)** | Dyno tools. |
 
-<div align="center">
+## Activity
 
-<img src="https://skillicons.dev/icons?i=cs,dotnet,py,js,nodejs,lua&theme=dark" alt="C#, .NET, Python, JavaScript, Node.js, Lua" height="42">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
+  <img src="assets/stats-light.svg" width="100%" alt="Stars, public repos, contributions in the last year, contribution calendar and top languages">
+</picture>
 
-</div>
-
-## Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=DVS-code&show_icons=true&bg_color=0D0A1A&title_color=A78BFA&icon_color=8B5CF6&text_color=D6D3E0&border_color=2E1065&ring_color=8B5CF6" alt="DVS GitHub stats">
-<img height="165" src="https://streak-stats.demolab.com?user=DVS-code&background=0D0A1A&border=2E1065&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=C4B5FD&sideNums=FFFFFF&currStreakNum=FFFFFF&dates=8F8FA3" alt="DVS contribution streak">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=DVS-code&bg_color=0D0A1A&color=C4B5FD&line=7C3AED&point=EDE9FE&area=true&area_color=4C1D95&hide_border=true&title_color=A78BFA" alt="DVS contribution graph" width="92%">
-
-</div>
-
-<img src="assets/footer.png" width="100%" alt="">
+<sub>Drawn from GitHub's API once a day by <a href=".github/workflows/stats.yml">a workflow in this repo</a>.</sub>
