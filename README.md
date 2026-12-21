@@ -2,7 +2,7 @@
 
 I make modding tools for GTA VI and Forza Horizon 6. All of it is free and open source.
 
-Videos are on [YouTube](https://www.youtube.com/@DVSsquad), the community hangs out in [Vice City Modz](https://discord.gg/xfcRJTG3Z6) on Discord, and [xuvo.dev](https://xuvo.dev) is my site.
+Videos are on [YouTube](https://www.youtube.com/@DVSsquad). For chat, the Forza crowd is in [Forza Underground](https://discord.gg/4bXKdbFPX2) and the GTA VI one is in [Vice City Modz](https://discord.gg/xfcRJTG3Z6), both on Discord. I also make Discord bots, over at [xuvo.dev](https://xuvo.dev).
 
 ### GTA VI
 
