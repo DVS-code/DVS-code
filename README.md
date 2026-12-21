@@ -1,57 +1,34 @@
-<img src="assets/banner.svg" width="100%" alt="DVS: GTA VI and Forza Horizon 6 modding tools">
+<a href="#gta-vi"><img src="assets/modloader.svg" width="100%" alt="DVS mod loader: every DVS tool for GTA VI and Forza Horizon 6 loading one by one"></a>
 
-<div align="center">
+I make modding tools for GTA VI and Forza Horizon 6. All of it is free and open source.
 
-Free, open-source modding tools for **GTA VI** and **Forza Horizon 6**.
+Videos are on [YouTube](https://www.youtube.com/@DVSsquad), the community hangs out in [Vice City Modz](https://discord.gg/xfcRJTG3Z6) on Discord, and [xuvo.dev](https://xuvo.dev) is my site.
 
-[![YouTube](https://img.shields.io/badge/YouTube-DVSsquad-7c3aed?style=flat&logo=youtube&logoColor=white&labelColor=1a1033)](https://www.youtube.com/@DVSsquad) [![Discord](https://img.shields.io/badge/Discord-Vice%20City%20Modz-7c3aed?style=flat&logo=discord&logoColor=white&labelColor=1a1033)](https://discord.gg/xfcRJTG3Z6) [![Website](https://img.shields.io/badge/Web-xuvo.dev-7c3aed?style=flat&logo=googlechrome&logoColor=white&labelColor=1a1033)](https://xuvo.dev)
+### GTA VI
 
-</div>
+* [Vice City Studio](https://github.com/DVS-code/Vice-City-Studio) - the big one. Convert cars from other games, build your own models, and edit menus, liveries, sounds and handling, all in one Windows app with no hex editing. The pause menu in the ReVIvedMP multiplayer mod was built with its Menu Editor.
+* [GTA6Lens](https://github.com/DVS-code/GTA6Lens) - use your phone as a hand-held camera in the game: Car View, Freecam, a live view and recording
 
-## GTA VI
+### Forza Horizon 6
 
-<table>
-<tr>
-<td width="50%" valign="top">
+* [Forza Crypto Tool](https://github.com/DVS-code/Forza-Crypto-Tool) - FH6 save encryption, solved. Runs fully offline, so your keys stay yours
+* [Neptune](https://github.com/DVS-code/Neptune) - live tuning: animations, engine swaps and more
+* [LunyTunes](https://github.com/DVS-code/LunyTunes) - an external mod menu
+* [HorizonLens](https://github.com/DVS-code/HorizonLens-FH6) - GTA6Lens for Forza
+* [Offline Patcher](https://github.com/DVS-code/FH6-Offline-Patcher) - patches the game EXE and strips out its anti-cheat
+* [Badge Unlocker](https://github.com/DVS-code/FH6-Badge-Unlocker) - every profile badge in one click (it backs up your save first)
+* [Livery Swap](https://github.com/DVS-code/fh6-livery-swap) - turn liveries you downloaded from other players into your own
+* [Character Converter](https://github.com/DVS-code/FH6-Character-Converter) - get humanoid character models into the game
+* [DynoLab](https://github.com/DVS-code/FH6-DynoLab) - dyno tools
 
-### [Vice City Studio](https://github.com/DVS-code/Vice-City-Studio)
+### Lately
 
-Every GTA VI modding tool in one Windows app. Convert cars from other games, build your own models, and edit menus, liveries, sounds and handling. No hex editor needed. The pause menu in the ReVIvedMP multiplayer mod was built with its Menu Editor.
+<!-- lately:start -->
+- **Vice-City-Studio**: [Vice City Studio 0.6.2: the 0.6.2 and 0.6.3 of 2026-12-21 in one release](https://github.com/DVS-code/Vice-City-Studio/commit/7e45ad0339ad1d30ed44b4bfbcff8417f4f51f49) <sub>21 Dec</sub>
+- **Forza-Crypto-Tool**: [Update README to remove active development disclaimer](https://github.com/DVS-code/Forza-Crypto-Tool/commit/c987ceee4e4c267b55ea093977bd9a0141cc9a69) <sub>9 Dec</sub>
+- **GTA6Lens**: [Say why the camera waits (a mission camera, a cutscene...); iPhone ap…](https://github.com/DVS-code/GTA6Lens/commit/47f30a7816ec5a72ecb64587985ce68339b68944) <sub>5 Dec</sub>
+- **Neptune**: [Neptune v1.3.0: Animations tab, engine on/off and logs in DYNO](https://github.com/DVS-code/Neptune/commit/d9c77aeeff8110562bec13efffb45f6467a84f49) <sub>16 Nov</sub>
+- **HorizonLens-FH6**: [HorizonLens 1.3.0](https://github.com/DVS-code/HorizonLens-FH6/commit/e29612f77065edcceb1f178c8432f290ac68a92e) <sub>8 Nov</sub>
+<!-- lately:end -->
 
-[![Stars](https://img.shields.io/github/stars/DVS-code/Vice-City-Studio?style=flat&color=7c3aed&labelColor=1a1033&logo=github)](https://github.com/DVS-code/Vice-City-Studio/stargazers) ![C#](https://img.shields.io/badge/C%23-1a1033?style=flat&logo=dotnet&logoColor=white)
-
-</td>
-<td width="50%" valign="top">
-
-### [GTA6Lens](https://github.com/DVS-code/GTA6Lens)
-
-Use your phone as a hand-held camera inside GTA VI, with Car View, Freecam, a live view and recording. Its Forza twin is [HorizonLens](https://github.com/DVS-code/HorizonLens-FH6).
-
-[![Stars](https://img.shields.io/github/stars/DVS-code/GTA6Lens?style=flat&color=7c3aed&labelColor=1a1033&logo=github)](https://github.com/DVS-code/GTA6Lens/stargazers) ![Python](https://img.shields.io/badge/Python-1a1033?style=flat&logo=python&logoColor=white)
-
-</td>
-</tr>
-</table>
-
-## Forza Horizon 6
-
-| Tool | What it does |
-| --- | --- |
-| **[Forza Crypto Tool](https://github.com/DVS-code/Forza-Crypto-Tool)** | FH6 save encryption, solved. Runs fully offline, so your keys stay yours. |
-| **[Neptune](https://github.com/DVS-code/Neptune)** | Live tuning: animations, engine swaps and more. |
-| **[LunyTunes](https://github.com/DVS-code/LunyTunes)** | An external mod menu. |
-| **[HorizonLens](https://github.com/DVS-code/HorizonLens-FH6)** | Your phone as a hand-held camera, with live view and recording. |
-| **[Offline Patcher](https://github.com/DVS-code/FH6-Offline-Patcher)** | Patches the game to run offline. |
-| **[Badge Unlocker](https://github.com/DVS-code/FH6-Badge-Unlocker)** | Unlocks every profile badge in one click, after backing up your save. |
-| **[Livery Swap](https://github.com/DVS-code/fh6-livery-swap)** | Turns liveries you downloaded from other players into your own. |
-| **[Character Converter](https://github.com/DVS-code/FH6-Character-Converter)** | Converts humanoid character models for the game. |
-| **[DynoLab](https://github.com/DVS-code/FH6-DynoLab)** | Dyno tools. |
-
-## Activity
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" width="100%" alt="Stars, public repos, contributions in the last year, contribution calendar and top languages">
-</picture>
-
-<sub>Drawn from GitHub's API once a day by <a href=".github/workflows/stats.yml">a workflow in this repo</a>.</sub>
+<sub>The console and this list update themselves once a day from [scripts/update_profile.py](scripts/update_profile.py).</sub>
