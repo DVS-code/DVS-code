@@ -24,7 +24,7 @@ Videos are on [YouTube](https://www.youtube.com/@DVSsquad). For chat, the Forza 
 ### Lately
 
 <!-- lately:start -->
-- **Vice-City-Studio**: [Vice City Studio 0.6.2: the 0.6.2 and 0.6.3 of 2026-12-21 in one release](https://github.com/DVS-code/Vice-City-Studio/commit/7e45ad0339ad1d30ed44b4bfbcff8417f4f51f49) <sub>21 Dec</sub>
+- **Vice-City-Studio**: [Vice City Studio 0.6.4: backfires fixed and shown on the dyno, Forza'…](https://github.com/DVS-code/Vice-City-Studio/commit/e71a86c6fffabdc816ad0d5ea9a0f32884284b1d) <sub>22 Dec</sub>
 - **Forza-Crypto-Tool**: [Update README to remove active development disclaimer](https://github.com/DVS-code/Forza-Crypto-Tool/commit/c987ceee4e4c267b55ea093977bd9a0141cc9a69) <sub>9 Dec</sub>
 - **GTA6Lens**: [Say why the camera waits (a mission camera, a cutscene...); iPhone ap…](https://github.com/DVS-code/GTA6Lens/commit/47f30a7816ec5a72ecb64587985ce68339b68944) <sub>5 Dec</sub>
 - **Neptune**: [Neptune v1.3.0: Animations tab, engine on/off and logs in DYNO](https://github.com/DVS-code/Neptune/commit/d9c77aeeff8110562bec13efffb45f6467a84f49) <sub>16 Nov</sub>
