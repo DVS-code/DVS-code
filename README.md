@@ -24,9 +24,9 @@ Videos are on [YouTube](https://www.youtube.com/@DVSsquad). For chat, the Forza 
 ### Lately
 
 <!-- lately:start -->
-- **Vice-City-Studio**: [Vice City Studio 0.6.9: installed mods take megabytes instead of 109 …](https://github.com/DVS-code/Vice-City-Studio/commit/500a389830c35732ef90ee007513462c676887d6) <sub>24 Dec</sub>
+- **Vice-City-Studio**: [Vice City Studio 0.7.0: converted cars bring their own rims and fit t…](https://github.com/DVS-code/Vice-City-Studio/commit/1edef75eb8594177f370031d559c98b32923a356) <sub>25 Dec</sub>
+- **GTA6Lens**: [GTA6Lens 0.2.1: the camera moves on every frame beside other mods, 60…](https://github.com/DVS-code/GTA6Lens/commit/1db65818df2cc9c49ae85e8ca58c09e79542e5f1) <sub>25 Dec</sub>
 - **Forza-Crypto-Tool**: [Update README to remove active development disclaimer](https://github.com/DVS-code/Forza-Crypto-Tool/commit/c987ceee4e4c267b55ea093977bd9a0141cc9a69) <sub>9 Dec</sub>
-- **GTA6Lens**: [Say why the camera waits (a mission camera, a cutscene...); iPhone ap…](https://github.com/DVS-code/GTA6Lens/commit/47f30a7816ec5a72ecb64587985ce68339b68944) <sub>5 Dec</sub>
 - **Neptune**: [Neptune v1.3.0: Animations tab, engine on/off and logs in DYNO](https://github.com/DVS-code/Neptune/commit/d9c77aeeff8110562bec13efffb45f6467a84f49) <sub>16 Nov</sub>
 - **HorizonLens-FH6**: [HorizonLens 1.3.0](https://github.com/DVS-code/HorizonLens-FH6/commit/e29612f77065edcceb1f178c8432f290ac68a92e) <sub>8 Nov</sub>
 <!-- lately:end -->
